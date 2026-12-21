@@ -1,0 +1,13 @@
+name = "Siru RPG"
+author = "siru565"
+version = "0.0.1"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "0fe83d284039f40f71c9bb1d7febb820cb10959061e945ee02498ee42d29b65a"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "1.21.1"
