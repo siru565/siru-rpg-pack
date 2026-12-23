@@ -41,6 +41,10 @@ hash = "f89967ea9150d6e5371057dc31fc8b8180c79808410ee6318088fcf78a16f58f"
 metafile = true
 
 [[files]]
+file = "mods/siru-rpg-0.1.0.jar"
+hash = "1bf6995d1c2deb1df1631e0b1202ab0cbe750632efd8c814c86ac303ed256fe4"
+
+[[files]]
 file = "mods/sodium.pw.toml"
 hash = "4d96854edd65d5ce63304a3e04126be17a08a9c0c7de603eda3914524aa24164"
 metafile = true
