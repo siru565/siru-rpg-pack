@@ -1,0 +1,13 @@
+name = "SmoothPlayerAnimations"
+filename = "SmoothPlayerAnimations_Fabric_1.21.1_2.1.0.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/ZdlGpqTS/versions/NdzVdSbm/SmoothPlayerAnimations_Fabric_1.21.1_2.1.0.jar"
+hash-format = "sha512"
+hash = "50f4c63ca0028fd471163e3f1d05302bdd23a882d8a94eec6b81596e1ce46e4ad5e099052cac6a69793399ed778c8355d9756db5ee0828c68fa86e970193853e"
+
+[update]
+[update.modrinth]
+mod-id = "ZdlGpqTS"
+version = "NdzVdSbm"

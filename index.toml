@@ -1,6 +1,16 @@
 hash-format = "sha256"
 
 [[files]]
+file = "mods/better-combat.pw.toml"
+hash = "fd26bc20d42bbfe70f7043828590036224064406eecec6fa130058c2add97404"
+metafile = true
+
+[[files]]
+file = "mods/cloth-config.pw.toml"
+hash = "74ca1823c7a23e2759f1c96d9b3ae711ade5d1f8b759066899a2789cce9ba876"
+metafile = true
+
+[[files]]
 file = "mods/entityculling.pw.toml"
 hash = "78616952a07e7a09c80301e2780018183655a248d0a06a51efa75f546c25d16f"
 metafile = true
@@ -41,8 +51,13 @@ hash = "f89967ea9150d6e5371057dc31fc8b8180c79808410ee6318088fcf78a16f58f"
 metafile = true
 
 [[files]]
-file = "mods/siru-rpg-0.1.0.jar"
-hash = "1bf6995d1c2deb1df1631e0b1202ab0cbe750632efd8c814c86ac303ed256fe4"
+file = "mods/siru-rpg-0.2.0.jar"
+hash = "88d955a2e0b30d6d70b35f40e09f345588736f04f4a031f47dccb0d2e9599f58"
+
+[[files]]
+file = "mods/smoothplayeranimations.pw.toml"
+hash = "16a48826750aea89ecdb249f8eb8159d2d8d74bdd3e5dead115359c346cd4d35"
+metafile = true
 
 [[files]]
 file = "mods/sodium.pw.toml"
