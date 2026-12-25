@@ -51,8 +51,8 @@ hash = "f89967ea9150d6e5371057dc31fc8b8180c79808410ee6318088fcf78a16f58f"
 metafile = true
 
 [[files]]
-file = "mods/siru-rpg-0.4.0.jar"
-hash = "b740fc4b44cfb03800a2d0aee0c5143b7db49d60916632d3533b65ef3776facf"
+file = "mods/siru-rpg-0.4.1.jar"
+hash = "c8f619fc4ff8462a860367a0fff6ccf865715d04790304b61c492c5147af757d"
 
 [[files]]
 file = "mods/smoothplayeranimations.pw.toml"
