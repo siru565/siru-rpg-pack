@@ -56,8 +56,8 @@ hash = "f89967ea9150d6e5371057dc31fc8b8180c79808410ee6318088fcf78a16f58f"
 metafile = true
 
 [[files]]
-file = "mods/siru-rpg-0.6.0.jar"
-hash = "1ddd9c52e67108e2130dd472688df9a85f6ff62feec7df9683d123f9f04885ee"
+file = "mods/siru-rpg-0.6.1.jar"
+hash = "38053d2809c08372e5b98ff19c074bdc783cfff70d4885096811dfd34de75862"
 
 [[files]]
 file = "mods/smoothplayeranimations.pw.toml"
@@ -82,4 +82,9 @@ metafile = true
 [[files]]
 file = "shaderpacks/makeup-ultra-fast-shaders.pw.toml"
 hash = "dd2b23fc7c9523117c44e01d6b4ad918bb9a2d63e32d886e39bfc480dad84956"
+metafile = true
+
+[[files]]
+file = "shaderpacks/photon-shader.pw.toml"
+hash = "1e4109987a9d4b0bab4302601e08b365b0e3d5b3a39b14b7134f8655c29a6bcc"
 metafile = true
